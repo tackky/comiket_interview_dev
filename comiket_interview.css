@@ -1,0 +1,172 @@
+/* comiket_interview.css
+    Clean, responsive styles for comiket_interview.html
+    Designed for interview pages: header, interview content, transcript, sidebar, controls, print & dark mode.
+*/
+
+/* === Reset / base === */
+:root{
+  --bg: #ffffff;
+  --surface: #fbfbfd;
+  --muted: #6b6f76;
+  --text: #121318;
+  --accent: #ff4d6d; /* Comiket-ish vibrant pink/red */
+  --accent-2: #3b82f6;
+  --card: #ffffff;
+  --glass: rgba(255,255,255,0.6);
+  --radius: 10px;
+  --shadow: 0 6px 18px rgba(15,15,20,0.08);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Segoe UI Mono", monospace;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  --max-width: 1100px;
+  --gap: 18px;
+  --line-height: 1.55;
+}
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    background-color: #F0F8FF;
+  }
+
+  /* 左側目次 */
+  nav {
+    width: 220px;
+    background-color: #222;
+    color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    position: fixed;
+  }
+
+  nav h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+
+  nav h2 a
+  {
+    color: #fff;
+    text-decoration: none;
+  }
+
+  nav h2:hover {
+    color: #ffd700; /* ホバー時に色変化 */
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding-left: 10px;
+    display: block;
+  }
+
+  nav ul li a:hover {
+    color: #ffd700;
+  }
+
+  /* コンテンツエリア */
+  main {
+    margin-left: 240px;
+    padding: 20px;
+    max-width: 800px;
+  }
+
+  section {
+    margin-bottom: 50px;
+  }
+
+/* News/Alert box */
+.news-box {
+  background-color: #fff3cd;
+  border-left: 5px solid #ff4d6d;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+.news-box h2 {
+  margin-top: 0;
+  color: #ff4d6d;
+}
+
+.news-box ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+.tips-box {
+  background-color: #e7f3ff;
+  border-left: 4px solid #3b82f6;
+  padding: 12px 16px;
+  margin: 15px 0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+details.tips-box summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+  /* サブ目次のインデント */
+  ul ul {
+    padding-left: 20px;
+  }
+
+/* Responsive images & media */
+img,
+picture,
+figure img,
+svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Optional utility: scale but don't force-expand beyond intrinsic width */
+.responsive-img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    display: block;
+}
+
+/* Utility to make media fill a container (cropped if necessary) */
+.media-fill {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Ensure images in the main content are centered and styled nicely */
+main img,
+main picture {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: calc(var(--radius) / 2);
+    box-shadow: var(--shadow);
+}
